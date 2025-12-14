@@ -18,7 +18,7 @@ public class Student {
         return gpa;
     }
 
-    public void displayInfo() {
+    public void display() {
         System.out.println(
                 "Student: " + name +
                         ", Age: " + age +

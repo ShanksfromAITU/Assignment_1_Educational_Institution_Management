@@ -1,4 +1,3 @@
-
 public class Teacher {
 
     private String name;
@@ -19,7 +18,7 @@ public class Teacher {
         return experience;
     }
 
-    public void displayInfo() {
+    public void display() {
         System.out.println(
                 "Teacher: " + name +
                         ", Subject: " + subject +
